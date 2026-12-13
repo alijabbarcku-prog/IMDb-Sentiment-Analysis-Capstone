@@ -6,7 +6,7 @@
 This repository contains a reproducible NLP and Machine Learning pipeline (`analysis.ipynb`) evaluating Bag-of-Words and TF-IDF representations with Multinomial Naive Bayes, Logistic Regression, and Linear SVM on the Stanford IMDb dataset (50,000 reviews).
 
 ## Dataset Source
-- Official Stanford IMDb Dataset: https://ai.stanford.edu/~amaas/data/sentiment/
+- Official Stanford IMDb Dataset: https://www.kaggle.com/datasets/thedevastator/imdb-movie-review-sentiment-dataset
 - Automatically downloaded and extracted when running `analysis.ipynb`.
 
 ## How to Run
